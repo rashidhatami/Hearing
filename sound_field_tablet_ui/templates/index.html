@@ -4,8 +4,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <title>Sound-field response collection</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v='20260529n') }}">
-    <script defer src="{{ url_for('static', filename='app.js', v='20260529n') }}"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css', v='20260610b') }}">
+    <script defer src="{{ url_for('static', filename='app.js', v='20260610b') }}"></script>
   </head>
   <body data-theme="light">
     <button id="languageToggle" class="language-toggle" type="button" aria-label="Switch to Swedish">
@@ -40,43 +40,37 @@
           <div class="field-ring ring-one" aria-hidden="true"></div>
           <div class="field-ring ring-two" aria-hidden="true"></div>
           <div class="field-ring ring-three" aria-hidden="true"></div>
-          <svg class="sector-guides" viewBox="-300 -300 600 600" aria-hidden="true">
-            <g class="minor-sector-lines">
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(15)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(30)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(60)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(75)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(105)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(120)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(150)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(165)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(195)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(210)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(240)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(255)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(285)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(300)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(330)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(345)" />
+          <svg class="perimeter-ticks" viewBox="-300 -300 600 600" aria-hidden="true">
+            <g class="minor-ticks">
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(15)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(30)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(60)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(75)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(105)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(120)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(150)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(165)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(195)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(210)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(240)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(255)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(285)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(300)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(330)" />
+              <line x1="0" y1="-286" x2="0" y2="-274" transform="rotate(345)" />
             </g>
-            <g class="diagonal-sector-lines">
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(45)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(135)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(225)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(315)" />
+            <g class="diagonal-ticks">
+              <line x1="0" y1="-286" x2="0" y2="-270" transform="rotate(45)" />
+              <line x1="0" y1="-286" x2="0" y2="-270" transform="rotate(135)" />
+              <line x1="0" y1="-286" x2="0" y2="-270" transform="rotate(225)" />
+              <line x1="0" y1="-286" x2="0" y2="-270" transform="rotate(315)" />
             </g>
-            <g class="major-sector-lines">
-              <line x1="0" y1="0" x2="0" y2="-286" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(90)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(180)" />
-              <line x1="0" y1="0" x2="0" y2="-286" transform="rotate(270)" />
+            <g class="major-ticks">
+              <line x1="0" y1="-286" x2="0" y2="-264" />
+              <line x1="0" y1="-286" x2="0" y2="-264" transform="rotate(90)" />
+              <line x1="0" y1="-286" x2="0" y2="-264" transform="rotate(180)" />
+              <line x1="0" y1="-286" x2="0" y2="-264" transform="rotate(270)" />
             </g>
-          </svg>
-          <svg class="field-waves" viewBox="0 0 600 600" aria-hidden="true">
-            <path d="M84 230 C165 185 226 260 306 218 C395 171 455 205 516 160" />
-            <path d="M58 318 C145 250 228 358 318 295 C386 248 464 286 540 226" />
-            <path d="M100 410 C176 338 256 455 352 374 C416 320 474 360 520 318" />
-            <path d="M132 150 C230 96 270 174 358 130 C424 98 462 118 502 88" />
           </svg>
           <div class="tap-feedback" aria-hidden="true"></div>
           <div class="center-badge">

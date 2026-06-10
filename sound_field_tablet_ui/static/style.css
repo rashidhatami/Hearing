@@ -24,10 +24,9 @@
   --ring-color: rgba(88, 179, 189, 0.22);
   --ring-soft: rgba(88, 179, 189, 0.16);
   --ring-warm: rgba(221, 188, 104, 0.18);
-  --sector-minor: rgba(39, 151, 164, 0.2);
-  --sector-diagonal: rgba(36, 156, 169, 0.27);
-  --sector-major: rgba(25, 143, 156, 0.4);
-  --wave-color: rgba(42, 174, 188, 0.42);
+  --tick-minor: rgba(39, 151, 164, 0.38);
+  --tick-diagonal: rgba(36, 156, 169, 0.5);
+  --tick-major: rgba(25, 143, 156, 0.68);
   --center-bg: rgba(255, 255, 255, 0.74);
   --center-border: rgba(95, 183, 191, 0.28);
   --center-icon: #2aa6b2;
@@ -71,10 +70,9 @@ body[data-theme="dark"] {
   --ring-color: rgba(111, 226, 235, 0.18);
   --ring-soft: rgba(111, 226, 235, 0.12);
   --ring-warm: rgba(233, 197, 113, 0.13);
-  --sector-minor: rgba(119, 231, 240, 0.17);
-  --sector-diagonal: rgba(128, 235, 243, 0.24);
-  --sector-major: rgba(151, 244, 250, 0.34);
-  --wave-color: rgba(108, 224, 234, 0.35);
+  --tick-minor: rgba(119, 231, 240, 0.31);
+  --tick-diagonal: rgba(128, 235, 243, 0.44);
+  --tick-major: rgba(151, 244, 250, 0.62);
   --center-bg: rgba(16, 40, 53, 0.76);
   --center-border: rgba(116, 226, 234, 0.26);
   --center-icon: #72dce6;
@@ -312,7 +310,7 @@ body[data-theme="dark"] .theme-icon-sun {
   border-color: var(--ring-warm);
 }
 
-.sector-guides {
+.perimeter-ticks {
   position: absolute;
   inset: 2.5%;
   width: 95%;
@@ -321,40 +319,24 @@ body[data-theme="dark"] .theme-icon-sun {
   pointer-events: none;
 }
 
-.sector-guides line {
+.perimeter-ticks line {
   vector-effect: non-scaling-stroke;
   stroke-linecap: round;
 }
 
-.minor-sector-lines line {
-  stroke: var(--sector-minor);
-  stroke-width: 1.15;
+.minor-ticks line {
+  stroke: var(--tick-minor);
+  stroke-width: 1.3;
 }
 
-.diagonal-sector-lines line {
-  stroke: var(--sector-diagonal);
-  stroke-width: 1.35;
+.diagonal-ticks line {
+  stroke: var(--tick-diagonal);
+  stroke-width: 1.55;
 }
 
-.major-sector-lines line {
-  stroke: var(--sector-major);
-  stroke-width: 1.75;
-}
-
-.field-waves {
-  position: absolute;
-  inset: 5%;
-  width: 90%;
-  height: 90%;
-  opacity: 0.42;
-  filter: drop-shadow(0 8px 18px rgba(44, 173, 185, 0.16));
-}
-
-.field-waves path {
-  fill: none;
-  stroke: var(--wave-color);
-  stroke-width: 6;
-  stroke-linecap: round;
+.major-ticks line {
+  stroke: var(--tick-major);
+  stroke-width: 2;
 }
 
 .center-badge {
